@@ -1,5 +1,3 @@
-# Accessory: Drone Claw
-
 Methods
 - `grab() -> true | nil, string` (main thread)
   - Picks up the block under the drone (or at the drone's feet if standing inside a block), including block entity NBT when present.
